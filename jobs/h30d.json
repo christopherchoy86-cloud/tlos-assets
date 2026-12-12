@@ -1,0 +1,29 @@
+[
+ {
+  "key": "e30_kf8",
+  "kind": "img",
+  "url": "https://api-singapore.klingai.com/v1/images/multi-image2image",
+  "pollBase": "https://api-singapore.klingai.com/v1/images/multi-image2image",
+  "body": {
+   "model_name": "kling-v2-1",
+   "prompt": "Two friends stand side by side on the floor of a cosy living room: Brick (huge, very wide muscular man with a thick neck, big round cheerful face, very short black buzz cut hair, thick black eyebrows, red tank top, black gym shorts, red and black sneakers) on the right, smiling quietly with one hand in his shorts pocket, and Leo (tall skinny nervous young man with a long narrow face, messy spiky black hair, thick black eyebrows, dark eyes, oversized green hoodie, baggy blue jeans, green sneakers) on the left, gently holding Brick's wrist at waist height. Behind them a sofa, beside them a low wooden table with a small brass bell. Bright 3D animated cartoon, soft rounded shapes, glossy rendering, saturated colours, full-bleed film still filling the whole picture, characters exactly match the reference images (same faces, hair, outfits), no logos, no brand marks, no words or letters anywhere.",
+   "subject_image_list": [
+    {
+     "subject_image": "https://raw.githubusercontent.com/christopherchoy86-cloud/tlos-assets/main/leo.png"
+    },
+    {
+     "subject_image": "https://raw.githubusercontent.com/christopherchoy86-cloud/tlos-assets/main/brick.png"
+    },
+    {
+     "subject_image": "https://raw.githubusercontent.com/christopherchoy86-cloud/tlos-assets/main/leo.png"
+    },
+    {
+     "subject_image": "https://raw.githubusercontent.com/christopherchoy86-cloud/tlos-assets/main/brick.png"
+    }
+   ],
+   "n": 2,
+   "aspect_ratio": "9:16",
+   "external_task_id": "tlos-e30-kf8-__NOW__"
+  }
+ }
+]
